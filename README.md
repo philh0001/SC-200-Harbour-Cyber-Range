@@ -1,4 +1,4 @@
-# Harbour Cyber Range (SC-200 study)
+# Harbour Cyber Range (SC-200 study)  in progress and pending updates
 
 Harbour Cyber Range is a set of practice labs for security investigation with Microsoft tools. I started it for my own learning and use it as hands-on practice for my SC-200 study. It is still in progress. This page explains what the range is, how it was built and what my part in it was.
 
