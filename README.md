@@ -2,14 +2,9 @@
 
 Harbour Cyber Range is a set of practice labs for security investigation with Microsoft tools. I started it for my own learning and use it as hands-on practice for my SC-200 study. It is still in progress. This page explains what the range is, how it was built and what my part in it was.
 
-- **Author:** Philip Hope
-- **Context:** Personal learning project. It is not workplace or production work.
-- **Certification:** SC-200 (Microsoft Security Operations Analyst) study in progress. I do not hold the certification yet.
-- **Status:** In progress. The repository was started in December 2026.
-- **How it was made:** I set the priorities and play-tested the investigation days. AI coding agents wrote the code. There is more on this under "How it was built".
-- **Data:** All data in the labs is synthetic. There is no real tenant data, no real accounts and no credentials.
 
-The code is in a private repository, which also holds the answers to the labs. This page shows the range through screenshots instead.
+- **Context:** Personal learning project. It is not workplace or production work.
+- **Certification:** SC-200 (Microsoft Security Operations Analyst) study in progress.
 
 ## What it is
 
